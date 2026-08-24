@@ -18,16 +18,16 @@ function renderGrid(videos) {
     };
     tile.appendChild(img);
 
-    var info = document.createElement('div');
+    var info = document.createElement('span');
     info.className = 'tile-info';
 
-    var title = document.createElement('p');
+    var title = document.createElement('span');
     title.className = 'tile-title';
     title.textContent = video.title || '';
     info.appendChild(title);
 
     if (video.duration) {
-      var duration = document.createElement('p');
+      var duration = document.createElement('span');
       duration.className = 'tile-duration';
       duration.textContent = video.duration;
       info.appendChild(duration);

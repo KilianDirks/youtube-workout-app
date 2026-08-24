@@ -34,6 +34,8 @@ body {
   display: block;
   width: 100%;
   min-height: 44px;
+  -webkit-appearance: none;
+  appearance: none;
   background: #1c1c1c;
   border: none;
   color: inherit;
@@ -82,16 +84,19 @@ body {
 }
 
 .tile-info {
+  display: block;
   padding: 10px 12px 12px;
 }
 
 .tile-title {
+  display: block;
   font-size: 17px;
   line-height: 1.3;
   margin: 0 0 4px;
 }
 
 .tile-duration {
+  display: block;
   font-size: 14px;
   color: #999999;
   margin: 0;
