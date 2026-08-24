@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+<title>YouTube-Workout-App</title>
+</head>
+<body>
+
+<div id="grid" class="grid"></div>
+<div id="error" class="error" hidden></div>
+
+<div id="overlay" class="overlay" hidden>
+  <div class="player">
+    <iframe id="player-iframe" allow="fullscreen" allowfullscreen></iframe>
+  </div>
+  <button id="close-btn" class="close-btn" type="button" aria-label="Schließen">&times;</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
